@@ -1,6 +1,6 @@
 ---
 layout: post
-title: -GAME- カフと未完成な零番街[日本語版リリース]
+title: -GAME- カフと未完成な零番街[日本語版12月16日頃リリース]
 categories: 二次创作
 tags:
 - 可不
