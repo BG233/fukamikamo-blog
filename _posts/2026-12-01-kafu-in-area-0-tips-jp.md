@@ -1,11 +1,11 @@
 ---
 layout: post
-title: -GAME- カフ未完成简要攻略
+title: -GAME- カフ未完成簡易攻略
 categories: 二次创作
 tags:
 - 可不
 - GAME
-date: 2026-08-20 00:00 +0800
+date: 2026-12-02 00:00 +0800
 toc: true
 ---
 
