@@ -195,7 +195,7 @@ toc: true
 <details>
   <summary>【Type-α_02】</summary>
   <p></p>
-  <p> 住宅街へ続く橋の上。 </p>
+  <p> 零番団地へ続く橋の上。 </p>
 </details>
 
 
