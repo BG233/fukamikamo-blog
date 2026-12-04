@@ -30,7 +30,7 @@ toc: true
 
 <b>支持语言：</b>简体中文
 
-* 今後日本語版の提供も予定しております
+* 日本語版は[別ページ](https://bg233.github.io/fukamikamo-blog/%E4%BA%8C%E6%AC%A1%E5%88%9B%E4%BD%9C/2026/12/01/kafu-in-area-0-release-jp/)にて公開しています。
 
 <b>基本操作：</b>
 
