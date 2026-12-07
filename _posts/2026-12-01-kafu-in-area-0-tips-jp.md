@@ -188,7 +188,7 @@ toc: true
 <details>
   <summary>【Type-α_01】</summary>
   <p></p>
-  <p> 書籍館、または大学の外。 </p>
+  <p> 中央通りの上部、または書籍館や大学の外側。 </p>
 </details>
 
 

@@ -190,7 +190,7 @@ toc: true
 <details>
   <summary>【Type-α_01】</summary>
   <p></p>
-  <p> 图书馆或者大学门口。</p>
+  <p> 中央通路上方或者图书馆或者大学门口。</p>
 </details>
 
 
