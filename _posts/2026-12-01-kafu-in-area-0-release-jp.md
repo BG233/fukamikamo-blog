@@ -88,7 +88,7 @@ toc: true
 ![picture 4](/fukamikamo-blog/assets/posts/kafu-in-area-0/release-4-jp.png)
 
 ## ◇ 攻略ヒント ◇
-簡易攻略ページは[こちら](https://bg233.github.io/fukamikamo-blog/%E4%BA%8C%E6%AC%A1%E5%88%9B%E4%BD%9C/2026/08/01/kafu-in-area-0-tips-jp/)からご覧いただけます。
+簡易攻略ページは[こちら](https://bg233.github.io/fukamikamo-blog/%E4%BA%8C%E6%AC%A1%E5%88%9B%E4%BD%9C/2026/12/01/kafu-in-area-0-tips-jp/)からご覧いただけます。
 
 ## ◇ 不具合報告・お問い合わせ ◇
 バグや不具合が発生した場合は、連絡用メールアドレス（fukamikamo@gmail.com）までご報告いただけますと幸いです。
