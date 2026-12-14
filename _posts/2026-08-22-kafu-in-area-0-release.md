@@ -13,7 +13,7 @@ toc: true
 在游玩本作之前，推荐将原作「神椿市协奏中。」游玩至进度100%。
 ```
 ## ◇ 游戏下载 ◇
-* 网页直接下载：[点击此处下载v1.8版本](https://github.com/BG233/fukamikamo-blog/releases/download/release-v1.8/KafuMikansei-v1.8.rar)
+* 网页直接下载：[点击此处下载v2.0版本](https://github.com/BG233/fukamikamo-blog/releases/download/release-v2.0/KafuMikansei-v2.0.rar)
 * 夸克网盘：[链接地址](https://pan.quark.cn/s/eb067aa1f403) 提取码：3c5H
 
 <b>存档迁移：</b>
@@ -92,6 +92,12 @@ OK的情况：
 * 出现问题的存档文件（【www】文件夹中的【save】文件夹）。
 
 ## ◇ 发布日志 ◇
+* 2026-12.15 00:00 更新v2.0
+  - 修复或规避了部分地图的贴图层次或碰撞BUG；
+  - 修复了在放送局线会导致游戏无法进行的一处BUG；
+  - 修复了游戏战斗日志框在某处无法将文字显示完全的BUG；
+  - 修复了某个支线小任务旗标树立错误的BUG；
+  - 修复了多处游戏细节与设计意图不一致的BUG，以及轻微修改了攻略网页的描述；
 * 2026-11.28 00:00 更新v1.8
   - 修正某个小任务无法立起完成旗标的BUG；
   - 修复任务显示上的文本小BUG。
