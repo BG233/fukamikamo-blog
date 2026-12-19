@@ -271,10 +271,39 @@ toc: true
   <p></p>
   <p> 等级提升至40级。</p>
 </details>
+---
+
+## ◇ 公会堂的钥匙 ◇
+<details>
+  <summary>【某处的钥匙所在位置】</summary>
+  <p></p>
+  <p> 公会堂入口左侧区域，在叠满箱子的地方调查最左侧的箱子。</p>
+</details>
+
+
+<details>
+  <summary>【某处的钥匙使用位置】</summary>
+  <p></p>
+  <p> 公会堂入口左侧区域再往里的STAFF室区域，最上方最左侧的房间。</p>
+  <p> 调查下方一行STAFF储藏柜中间的柜子。</p>
+</details>
+
+<details>
+  <summary>【天台的钥匙所在位置】</summary>
+  <p></p>
+  <p> 使用“某处的钥匙”后获得某个投币式储物柜的钥匙，打开对应投币式储物柜获得。</p>
+</details>
+
+<details>
+  <summary>【舞台后台的钥匙所在位置】</summary>
+  <p></p>
+  <p> 公会堂天台，击败boss后。</p>
+</details>
+
 
 ---
 
-## ◇ 图书馆 ◇
+## ◇ 图书馆的暗门 ◇
 <details>
   <summary>【左侧暗门】</summary>
   <p></p>
